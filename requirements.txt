@@ -4,3 +4,5 @@ torchvision
 pillow
 matplotlib
 scikit-learn
+tqdm
+tensorboard
